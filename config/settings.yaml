@@ -1,0 +1,31 @@
+# Job Search Criteria & Settings
+
+# Roles you are actively looking for
+target_roles:
+  - "Fullstack Engineer"
+  - "Senior Python Developer"
+  - "AI Engineer"
+  - "Backend Engineer"
+
+# Geographic & Work Preference
+location_preference: "Remote"
+target_regions:
+  - "United States"
+  - "European Union"
+  - "Southeast Asia"
+
+# Minimum annual salary (USD)
+salary_floor: 120000
+
+# Companies to avoid (competitors, bad reviews, etc.)
+excluded_companies:
+  - "Facebook"
+  - "Amazon"
+  - "Netflix"
+  - "Google"
+
+# Experience Level
+experience_level: "Senior"
+
+# Max applications per day
+max_apps_per_day: 5

@@ -1,0 +1,9 @@
+browser-use
+playwright
+langchain-openai
+langgraph
+qdrant-client
+praw
+python-dotenv
+requests
+aiosqlite # For async sqlite if needed, but we have DatabaseManager synchronous for now
