@@ -3,3 +3,6 @@
 .env.*
 !.env.example
 !.env.sample
+/config/profile.yaml
+*.log
+/docs/session_log.md
